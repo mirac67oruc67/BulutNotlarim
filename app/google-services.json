@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "129324157927",
+    "project_id": "bulutnotlarim0000",
+    "storage_bucket": "bulutnotlarim0000.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:129324157927:android:7fae4c7a0636b07b124b42",
+        "android_client_info": {
+          "package_name": "com.example.bulutnotlarim"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCm8ILfzt-gV-zW24kSDPQzojSb2GywP80"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

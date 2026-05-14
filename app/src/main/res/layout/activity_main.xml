@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:gravity="center_horizontal"
+    android:background="#E3F2FD">
+
+    <TextView
+        android:id="@+id/tvHosgeldin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Lütfen Giriş Yapın"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginTop="30dp"
+        android:layout_marginBottom="30dp"/>
+
+    <!-- Google Giriş Butonu -->
+    <Button
+        android:id="@+id/btnGoogleGiris"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="GOOGLE İLE GİRİŞ YAP"
+        android:backgroundTint="#F44336" />
+
+    <!-- Başlangıçta gizli olacak olan veri giriş alanı -->
+    <LinearLayout
+        android:id="@+id/veriGirisAlani"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone"> <!-- gone = görünmez ve yer kaplamaz -->
+
+        <EditText
+            android:id="@+id/etGizliNot"
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:hint="Buluta kaydedilecek notun..."
+            android:background="@android:color/white"
+            android:gravity="top"
+            android:padding="10dp"
+            android:layout_marginBottom="15dp"/>
+
+        <Button
+            android:id="@+id/btnBulutaKaydet"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="BULUTA KAYDET ☁️"
+            android:backgroundTint="#4CAF50" />
+    </LinearLayout>
+
+</LinearLayout>
